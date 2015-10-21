@@ -1,1 +1,1 @@
-Welcome to the longyp.com wiki!
+[漫画RAW 無料ダウンロード RAW MANGA FREE DOWNLOAD!](http://www.longyp.com)  longyp.com 
